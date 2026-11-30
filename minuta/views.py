@@ -701,13 +701,31 @@ def extraer_fecha_celda(val):
 
 
 def limpiar_texto_celda(val):
-    """Limpia textos vacíos, guiones o None de celdas."""
+    """Limpia textos vacíos, guiones o None de celdas, elimina calorías (kl/kcal) y regulariza formato a oración."""
     if val is None:
         return ''
     s = str(val).strip()
     if s.startswith('---') or s == '-' or s.lower() == 'none':
         return ''
-    return s
+    # Quitar calorías en paréntesis o corchetes ej: (49 kcal.), (280 kcal.), (268 kcal), [120 kl]
+    s = re.sub(r'[\(\[]\s*\d+\s*(?:k?cal|kl|k\b)[^\)\]]*[\)\]]', '', s, flags=re.I)
+    # Quitar calorías sueltas ej: 49 kcal., 280 kl
+    s = re.sub(r'\b\d+\s*(?:k?cal|kl|k\b)\.?', '', s, flags=re.I)
+    # Limpiar espacios repetidos y puntuación sobrante en bordes
+    s = re.sub(r'\s+', ' ', s).strip(' .-,')
+    if not s:
+        return ''
+    # Regularizar texto a estilo oración/título legible (ej: "POROTOS GRANADOS" -> "Porotos granados")
+    parts = re.split(r'(\s*[\/\,\+\-]\s*)', s)
+    res = []
+    for p in parts:
+        if not p or re.match(r'^\s*[\/\,\+\-]\s*$', p):
+            res.append(p)
+        else:
+            p_clean = p.strip()
+            if p_clean:
+                res.append(p_clean[0].upper() + p_clean[1:].lower())
+    return ''.join(res)
 
 
 def procesar_excel_minuta(wb_or_ws):

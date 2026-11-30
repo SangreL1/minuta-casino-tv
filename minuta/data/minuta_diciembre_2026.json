@@ -1,0 +1,5114 @@
+{
+  "dias": {
+    "2026-11-30": {
+      "colacion": "Churrasco queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Arrollado palta"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Capucchino con vainilla"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Jamón praga"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de tomates"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pescado frito",
+            "cantidad": 40
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Chuleta de cerdo asada",
+            "cantidad": 40
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz primavera"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Corbatitas atomatadas"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Porotos granados c/Chorizo",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Atun cebollin con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Haba"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Choclo"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Arroz con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Chocoflan"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de esparragos"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Estofado de cerdo"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Lazaña boloñesa"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Pure mixto"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Carbonada de vacuno"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Tomate neptuno con mix de ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate con cilanro"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Habas"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Arroz con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Chocoflan"
+          }
+        ]
+      }
+    },
+    "2026-12-01": {
+      "colacion": "Ave pimenton",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Suprema de pollo queso"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr pate"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Chocolate"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Buffet de queso"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de choclo"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pollo asado",
+            "cantidad": 70
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Pastel de choclo",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz chaufa"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Garbanzos guisados",
+            "cantidad": 10
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Atun cebollin con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Zapallo italiano"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Cebolla"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Semola con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Ilusion de jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Brownie"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de ave"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Cerdo al jugo"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Asado aleman"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Pure lyonesa"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Corbatas atomatadas"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Pantrucas"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Atun cebollin con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Choclo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Apio"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Poroto verde"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Semola con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Ilusion de jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Brownie"
+          }
+        ]
+      }
+    },
+    "2026-12-02": {
+      "colacion": "Mechada palta",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Atun cebolla cilantro"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Maicena"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Cocktel de frutas"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa carne con arroz"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Cancato de pescado",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Lasaña boloñesa",
+            "cantidad": 50
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz primavera"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Ajiaco de vacuno",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada cesar"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Haba"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Coliflor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Beterraga"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche con avena"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Torta tres leches"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Consome al huevo"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pollo truto arvejado"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Prietas lyonesas"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Espirales al olivo"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Tortilla de papas"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Lentejas parmesanas con vinesas salteadas"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada cesar"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Zanahoria"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche con avena"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Torta tres leches"
+          }
+        ]
+      }
+    },
+    "2026-12-03": {
+      "colacion": "Lomito queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Churrasco queso"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Capucchino con vainilla"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Sopaipillas"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema verduras"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Vacuno al jugo",
+            "cantidad": 60
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Aji de gallina",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Budin de verduras"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Arroz piamontes"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Porotos con mazamorra con longaniza asada",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pollo salteado con verduras al vapor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Chilena"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche asada"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque manzana canela"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa mejorada de vacuno"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Costillar de cerdo a lo pobre (costillar, Papas fritas,Arroz, Cebolla acaramelizada y longaniza)"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pollo salteado con verduras al vapor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Ens primavera"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche asada"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque manzana canela"
+          }
+        ]
+      }
+    },
+    "2026-12-04": {
+      "colacion": "Churrasco queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Huevo revuelto"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr manjar"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Frutilla"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Bufett de jamon"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa pollo con semola"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pescado frito",
+            "cantidad": 50
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Panita al ajillo",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz baltimore"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Tortilla de zanahoria"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Carbonada mixta",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Tomate reina"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Ceviche de mote"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Brocoli"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Acelga cruda"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Suspiro limeño"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Mote con huesillos"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Colegial"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de choclo"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Chuleta de cerdo"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Charquican de verduras"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas romero"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Huevo frito"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Arvejas guisadas con chorizos"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Tomate reina"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Apio"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Beterraga"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Suspiro limeño"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Mote con huesillos"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Colegial"
+          }
+        ]
+      }
+    },
+    "2026-12-05": {
+      "colacion": "Aliado palta",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Lomito tomate"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Avena"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Cocadas"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de tomates"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Rogout de pollo",
+            "cantidad": 40
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Salsa boloñesa",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Tortilla de acelga"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Spaguettis atomatados"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Lentejas parmesanas con vinesas salteadas",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada mediterranea"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Primavera"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Natilla"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Manjarate"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de carne con verduras"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Vacuno mongoliano"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Salsa alfredo"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz chaufan"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Canutones con albahaca"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Ajiaco de vacuno"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada mediterranea"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo morado"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Haba"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Natilla"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Manjarate"
+          }
+        ]
+      }
+    },
+    "2026-12-06": {
+      "colacion": "Lomito queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Jamon palta"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Chocolate"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Salame"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de ave con arroz"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Guatitas a la jardinera",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Vacuno mechado",
+            "cantidad": 60
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz pilaf"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Fritos de verduras"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Caldillo de mariscos",
+            "cantidad": 10
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pescado al horno con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Cebolla"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Choclo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Bavaroise"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Brazo de reina"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de calabaza"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pollo asado",
+            "cantidad": 400
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Chupe de mariscos",
+            "cantidad": 40
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas fritas"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Garbanzos guisados con chorizos",
+            "cantidad": 40
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pescado al horno con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pebre"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Zanahoria"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Bavaroise"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Brazo de reina"
+          }
+        ]
+      }
+    },
+    "2026-12-07": {
+      "colacion": "Ave pimenton/Mayonesa",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Huevo revuelto"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr manjar"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Avena"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Roscas"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Consome de res"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Strogonoff de vacuno",
+            "cantidad": 50
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Pollo a la mostaza",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz chaufa"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Tortilla de papa"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Porotos granados c/ Chorizo",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Omelette jamon/Queso con verduras al vapor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Cochayuyo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Arveja"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Arroz con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Brownie"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de champiñon"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Bolognesa"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Costillar de cerdo"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Spaguettis al olivo"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Arroz chaufa"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Omelette jamon/Queso con verduras al vapor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Betarraga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Arroz con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Brownie"
+          }
+        ]
+      }
+    },
+    "2026-12-08": {
+      "colacion": "Mechada queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Suprema pollo / Queso"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Capucchino con vainilla"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Buffet de queso"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de choclo"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pollo arvejado",
+            "cantidad": 50
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Panita al ajillo",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Espaguettis al cilantro"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Budin de verduras"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Cazuela de vacuno",
+            "cantidad": 40
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada griega"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Choclo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Apio"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Poroto verde"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Flan"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Pie de limon"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de carne con semola"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Vacuno al jugo"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Chupe de mariscos"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Corbatitas"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada griega"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Brocoli"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Cebolla"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Flan"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Pie de limon"
+          }
+        ]
+      }
+    },
+    "2026-12-09": {
+      "colacion": "Aliado palta",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Lomito tomate"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr pate"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Maicena"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Brownie"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Consome de ave"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pescado frito",
+            "cantidad": 60
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Pastel de choclo",
+            "cantidad": 40
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz pilaf"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Arvejas guisadas con chorizos",
+            "cantidad": 10
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pechuga de pollo con ensalada surtida"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Zanahoria"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Semola con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Chocoflan"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema esparragos"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Chuleta de cerdo asada"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Guatitas a la primavera"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas al perejil"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Arroz piamontes"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pechuga de pollo con ensalada surtida"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Haba"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Coliflor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Beterraga"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Semola con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Chocoflan"
+          }
+        ]
+      }
+    },
+    "2026-12-10": {
+      "colacion": "Churrasco queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Pollo con pimento"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Capucchino con vainilla"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Queque de chocolate"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de carne con verduras"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Estofado mixto",
+            "cantidad": 60
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Zapallo italiano relleno",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Fideos al pesto"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Verduras asadas"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Carbonada de vacuno",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada de atún"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Cebolla"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche asada"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Ilusion de jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque manzana canela"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de lentejas"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pollo asado"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Asado aleman"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Quifaros atomatados"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Pure al merken"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada de atún"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Porotos verdes"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche asada"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Ilusion de jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque manzana canela"
+          }
+        ]
+      }
+    },
+    "2026-12-11": {
+      "colacion": "Croqueta queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Completo italiano"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Semola"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Bufett de jamon"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de pollo con arroz"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pulpa de cerdo al jugo",
+            "cantidad": 60
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Salsa bontoux",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas doradas"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Spaguettis"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Porotos con riendas longaniza asada",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pescado al horno con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Choclo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Apio"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Beterraga"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Mousse"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Torta casera"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de arvejas con jamon"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Hamburguesa napolitana"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Milanesa de pollo"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Verduras al vapor"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Budin de coliflor"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pescado al horno con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Ceviche de mote"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Brocoli"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Leechuga"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Mousse"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Torta casera"
+          }
+        ]
+      }
+    },
+    "2026-12-12": {
+      "colacion": "Lomito queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Churrasco queso lechuga"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr manjar"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Avena"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Masa breden master"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de espárragos"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Estofado de vacuno",
+            "cantidad": 60
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Pastel de papas",
+            "cantidad": 10
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Corbatitas"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Ajiaco de vacuno",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada cesar"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Haba"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche nevada"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Masa breden master"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de pollo con arroz"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Truto de pollo a la mostaza"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Higado al ajillo"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas fritas"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Budin de acelgas"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada cesar"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Poroto a la chilena"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Apio"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche nevada"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Masa breden master"
+          }
+        ]
+      }
+    },
+    "2026-12-13": {
+      "colacion": "Ave pimenton/Mayonesa",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Huevo revuelto"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Chocolate"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Calzon roto"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de carne con caracolitos"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Croquetas atun jurel",
+            "cantidad": 10
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Chuleta de cerdo",
+            "cantidad": 60
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Epirales atomatados"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Pure lyonesa"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Lentejas guisadas con chorizos",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Fideos toscana, Huevo duro y ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pebre"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Zanahoria"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Natilla"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Kuchen de manzana"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de tomates"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pescado napolitano"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Albondigas atomatadas"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz verde"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Fideos atomatados"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Fideos toscana, Huevo duro y ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Choclo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Natilla"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Kuchen de manzana"
+          }
+        ]
+      }
+    },
+    "2026-12-14": {
+      "colacion": "Aliado palta",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Churrasco palta tomate"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr pate"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche de frutilla"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Coktel de frutas"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Consome al huevo"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Vacuno al jugo",
+            "cantidad": 50
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Pastel de choclo",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Espirales"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Cazuela de ave",
+            "cantidad": 40
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Omelette jamon/Queso con verduras al vapor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Arveja"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Coliflor"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche con avena"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Mote con huesillos"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Torta casera"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de cholo"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Cerdo asado"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Hamburguesa napolitana"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Pure rustico"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Budin de coliflor"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Lentejas guisadas con vienesas"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Omelette jamon/Queso con verduras al vapor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Choclo"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche con avena"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Mote con huesillos"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Torta casera"
+          }
+        ]
+      }
+    },
+    "2026-12-15": {
+      "colacion": "Mechada queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Huevo revuelto"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Semola"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Salame"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa pollo con fideos"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pescado frito",
+            "cantidad": 50
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Salsa italiana",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas lyonesa"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Spaguettis"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Porotos granados con chorizos",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada griega"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Brocoli"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Zanahoria"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Arroz con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque marmoleado"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de carne con semola"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pollo thai"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Chupe de mariscos"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Ajiaco de vacuno"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada griega"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Betarraga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Poroto verde"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Arroz con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque marmoleado"
+          }
+        ]
+      }
+    },
+    "2026-12-16": {
+      "colacion": "Lomito queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Hamburguesa tomate"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Avena"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Buffet de queso"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa verduras con arroz"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Chuleta de cerdo",
+            "cantidad": 70
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Pastel de papas",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz primavera"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Carbonada de ave",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada cesar"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Cochayuyo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Arveja"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Flan"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Tartaleta de fruta"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Consome de pollo"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Vacuno al jugo"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Pechuga de pollo a la mostaza"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas doradas"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Budin de zanahoria"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Arvejas guisadas con chorizo salteado"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada cesar"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Acelga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Zanahoria"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Flan"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Tartaleta de fruta"
+          }
+        ]
+      }
+    },
+    "2026-12-17": {
+      "colacion": "Hamburguesa queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Jamon palta"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Chocolate"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Torta"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de lentejas"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pollo asado",
+            "cantidad": 80
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Albondigas atomatadas",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Spaguettis"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Tortillas de coliflor"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Lentejas guisadas con vienesas",
+            "cantidad": 10
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Atun cebollin con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Rusa"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Ceviche de mote"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Semola con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque manzana canela"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de vacuno con semola"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Hamburguesa:tomate ,Queso,Lechuga,Palta,Cebolla caramelizada, Papas fritas"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas fritas"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Atun cebollin con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Poroto verde"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Semola con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque manzana canela"
+          }
+        ]
+      }
+    },
+    "2026-12-18": {
+      "colacion": "Churrasco queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Lomito tomate"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr manjar"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Maicena"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Buffet de queso"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema verduras"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Strogonoff de vacuno",
+            "cantidad": 50
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Pescado cancato",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas duquesas"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Verduras asada"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Ajiaco mixto",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Tomate reina"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Chilena"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Mousse"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Ilusion de jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Breden master"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de champiñon"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pulpa de cerdo con salsa de champiñon"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Aji de gallina"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Espirales al pesto"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Arroz piamontes"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Garbanzos guisados con vianesas"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Tomate reina"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Ceviche de mote"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Brocoli"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Leechuga"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Mousse"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Ilusion de jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Breden master"
+          }
+        ]
+      }
+    },
+    "2026-12-19": {
+      "colacion": "Ave pimenton/Mayonesa",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Huevo revuelto"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Capuccino"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Queque de chocolate"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa carne con arroz"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Panita lyonesa",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Lasaña boloñesa",
+            "cantidad": 50
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz pilaf"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Arvejas guisadas con chorizo salteado",
+            "cantidad": 10
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pescado al horno con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Haba"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Coliflor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Beterraga"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Flan de vainilla"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Torta tres leches"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Consome al huevo"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pollo truto arvejado"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Prietas lyonesas"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Tortilla de papas"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Budin de verduras"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Carbonada de vacuno"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pescado al horno con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Zanahoria"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Flan de vainilla"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Torta tres leches"
+          }
+        ]
+      }
+    },
+    "2026-12-20": {
+      "colacion": "Lomito queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Arrollado de huaso, Palta"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche de frutilla"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Sopaipillas"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema verduras"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Vacuno al jugo",
+            "cantidad": 50
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Zapallos italiano relleno",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Budin de verduras"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Corbatas al olivo"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Cazuela de vacuno",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pollo salteado con verduras al vapor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Chilena"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche asada"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Pie de limon"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de choclo"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Chuleta de cerdo"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Charquican de verduras"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas eneldo"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Huevo frito"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Pantrucas"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pollo salteado con verduras al vapor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Apio"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Beterraga"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche asada"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Pie de limon"
+          }
+        ]
+      }
+    },
+    "2026-12-21": {
+      "colacion": "Hamburguesa queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Churrasco tomate"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr pate"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Maicena"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Bufett de jamon"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Consome al huevo"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Vacuno al jugo",
+            "cantidad": 60
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Pastel de choclo",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz primavera"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Cazuela de ave",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Omelette jamon/Queso con verduras al vapor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Arveja"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Coliflor"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche con avena"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Mote con huesillos"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Torta casera"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de esparragos"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Cerdo asado"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Carme mongoliana"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Pure rustico"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Budin de coliflor"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Lentejas guisadas con vienesas"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Omelette jamon/Queso con verduras al vapor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Choclo"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche con avena"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Mote con huesillos"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Torta casera"
+          }
+        ]
+      }
+    },
+    "2026-12-22": {
+      "colacion": "Mechada queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Arrollado palta"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche capuccino"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Brownie"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de tomates"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pescado napolitano al horno",
+            "cantidad": 50
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Prieta lyonesas",
+            "cantidad": 40
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas gajos"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Pure mixto"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Porotos granados c/ Chorizo",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada de cesar"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Cochayuyo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Zanahoria"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Primavera"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Arroz con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque marmoleado"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de carne con verduras"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pechuga de pollo"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Hamburguesa napolitana"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas fritas"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Arroz perla"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Carbonada de vacuno"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada de cesar"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Habas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Arroz con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque marmoleado"
+          }
+        ]
+      }
+    },
+    "2026-12-23": {
+      "colacion": "Lomito queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Hamburguesa tomate, Lechuga"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Chocolate"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Salame"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa pollo con fideos"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Chuleta de cerdo",
+            "cantidad": 70
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Charquican de vacuno",
+            "cantidad": 10
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Spaguettis atomatado"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Huevo frito(1)"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Ajiaco mixto",
+            "cantidad": 30
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pescado al horno con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Beterraga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Choclo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Flan"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Tartaleta de fruta"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de choclo"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pescado napolitano"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Salsa boloñesa"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Tortilla de verduras"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Quifaros"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Arvejas guisadas con chorizos"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pescado al horno con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pebre"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Zanahoria"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Flan"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Tartaleta de fruta"
+          }
+        ]
+      }
+    },
+    "2026-12-24": {
+      "colacion": "Ave pimenton/Mayonesa",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Aliado"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr queso crema"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Semola"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Berlines"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema verduras"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Vacuno al jugo",
+            "cantidad": 70
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Aji de gallina",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Budin de verduras"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Arroz piamontes"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Garbanzos guisados con longaniza asada",
+            "cantidad": 10
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pollo salteado con verduras al vapor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Habas a la chilena"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Semola con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque manzana canela"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Consome de pollo"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Vacuno con salsa a la pimienta"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Pechuga rellena a la mostaza"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas al gratin"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Arroz chaufan"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga con queso mantecoso en cubos"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate con palmito"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Choclo con cebollin"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea gitana"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Arroz con leche casero y canela"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Torta red velvet"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Macedonia con crema"
+          }
+        ]
+      }
+    },
+    "2026-12-25": {
+      "colacion": "Churrasco queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Completo italiano"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Frutilla"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Brownie"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa pollo con semola"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pescado frito",
+            "cantidad": 60
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Panita al ajillo",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Pure rustico"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Tortilla de zanahoria"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Carbonada mixta",
+            "cantidad": 20
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Tomate reina"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Ceviche de mote"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Brocoli"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Acelga cruda"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Mousse"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Ilusion de jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Chocloflan"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de carne con verduras"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Vacuno mongoliano"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Salsa alfredo"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz chaufan"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Corbatas con albahaca"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Ajiaco de vacuno"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada mediterranea"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo morado"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Choclo"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Mousse"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Ilusion de jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Chocoflan"
+          }
+        ]
+      }
+    },
+    "2026-12-26": {
+      "colacion": "Aliado palta",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Atun cebolla cilantro"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr manjar"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Chocolate"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Roscas"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de tomates"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Rogout de pollo",
+            "cantidad": 50
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Salsa boloñesa",
+            "cantidad": 90
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz pilaf"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Spaguettis atomatados"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Cazuela de vacuno",
+            "cantidad": 10
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada mediterranea"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Primavera"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Flan de vainilla"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Torta tres leches"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de tomate"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pollo asado"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Chupe de mariscos"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas fritas"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Garbanzos guisados con chorizos"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pescado al horno con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pebre"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Zanahoria"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Flan de vainilla"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Torta tres leches"
+          }
+        ]
+      }
+    },
+    "2026-12-27": {
+      "colacion": "Lomito queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Jamon palta"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Capucchino con vainilla"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Buffet de jamon"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa pollo con arroz"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Prietas lyonesas",
+            "cantidad": 25
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Pastel de choclo",
+            "cantidad": 25
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas doradas"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Lentejas parmesanas con vinesas salteadas",
+            "cantidad": 40
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada cesar"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Chilena"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Apio"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Beterraga"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche asada"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Pie de limon"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de carne con verduras"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Estofado de cerdo"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Panita al ajillo"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Espirales al olivo"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Tortilla de primavera"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Pantrucas"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Atun cebollin con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Poroto a la chilena"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Apio"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche asada"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Pie de limon"
+          }
+        ]
+      }
+    },
+    "2026-12-28": {
+      "colacion": "Bufett de jamon",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Arrollado palta"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Capucchino con vainilla"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Buffet de queso"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de tomates"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pescado frito"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Chuleta de cerdo asada"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Arroz primavera"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Corbatitas atomatadas"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Carbonada de mixta"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Atun cebollin con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo cilantro"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Habas a la chilena"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Choclo"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Arroz con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Breden master"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de esparragos"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Estofado de cerdo"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Lazaña boloñesa"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Cazuela de vacuno"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Tomate neptuno con mix de ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate con cilanro"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Habas"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Arroz con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Breden master"
+          }
+        ]
+      }
+    },
+    "2026-12-29": {
+      "colacion": "Mechada queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Huevo revuelto"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Capuccino"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Berlines"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Consome de ave"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Vacuno al jugo"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Pastel de choclo"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Pure lyonesa"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Arvejas guisadas con chorizos"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pechuga de pollo con ensalada surtida"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga aceituna"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Zanahoria"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche asada"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Ilusion de jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque manzana canela"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa de carne con arroz"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Pollo asado"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Asado aleman"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Canutones atomatados"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Pure al merken"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Garbanzos guisados con chorizos"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada de atún"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Porotos verdes"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche asada"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Ilusion de jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque manzana canela"
+          }
+        ]
+      }
+    },
+    "2026-12-30": {
+      "colacion": "Lomito queso",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Churrasco palta tomate"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr pate"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche de frutilla"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Salame"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Sopa carne con fideos"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Panita lyonesa"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Lasaña boloñesa"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Espirales al pesto"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Ajiaco mixto"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Pescado al horno con ensaladas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Arvejas"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Coliflor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Beterraga cilantro"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Arroz con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Chocoflan"
+          }
+        ]
+      },
+      "cena": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema de champiñon"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Costillar de cerdo"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Zapallo relleno"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Papas duquesas"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Arroz chaufa"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Carbonada mixta"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Omelette jamon/Queso con verduras al vapor"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Lechuga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Betarraga"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Tomate"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Arroz con leche"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Chocoflan"
+          }
+        ]
+      }
+    },
+    "2026-12-31": {
+      "colacion": "Ave pimenton/Mayonesa",
+      "desayuno": {
+        "items": [
+          {
+            "categoria": "Porción Solida",
+            "texto": "Atun cebolla cilantro"
+          },
+          {
+            "categoria": "Variedad Pan",
+            "texto": "Hallulla y marraqueta"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Agr mermelada"
+          },
+          {
+            "categoria": "Agregado",
+            "texto": "Agr mantequilla"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Yogurt sabores"
+          },
+          {
+            "categoria": "P. Solida",
+            "texto": "Snack"
+          },
+          {
+            "categoria": "Porcion Liquida",
+            "texto": "Leche caliente"
+          },
+          {
+            "categoria": "Porridge",
+            "texto": "Leche c/ Maicena"
+          },
+          {
+            "categoria": "MEJORADO",
+            "texto": "Brownie"
+          }
+        ]
+      },
+      "almuerzo": {
+        "items": [
+          {
+            "categoria": "E.Caliente Sopa",
+            "texto": "Crema verduras"
+          },
+          {
+            "categoria": "Fondo Normal",
+            "texto": "Chuleta de cerdo asada"
+          },
+          {
+            "categoria": "Fondo Alternativo",
+            "texto": "Aji de gallina"
+          },
+          {
+            "categoria": "Acompañamiento Normal",
+            "texto": "Budin de verduras"
+          },
+          {
+            "categoria": "Acompañamiento Alternativo",
+            "texto": "Arroz piamontes"
+          },
+          {
+            "categoria": "TERCERA OPCION",
+            "texto": "Porotos con mazamorra con longaniza asada"
+          },
+          {
+            "categoria": "Hipocalórico",
+            "texto": "Ensalada de cesar"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Chilena"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Pepino"
+          },
+          {
+            "categoria": "Ensaladas",
+            "texto": "Repollo"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Fruta"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Leche asada"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Jalea"
+          },
+          {
+            "categoria": "Postres",
+            "texto": "Queque marmoleado"
+          }
+        ]
+      },
+      "cena": {
+        "items": []
+      }
+    }
+  }
+}
